@@ -1,4 +1,4 @@
-# MIDI Scale Finder
+# MIDI Key Finder
 
 Find the most likely **key/scale** (currently **Major/Minor only**) from either:
 
